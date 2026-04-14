@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: galgotias-chatbot-api
+    runtime: python
+    region: singapore   # closest to India
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn server:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false  # Set this secret in the Render dashboard → do not hardcode!
+      - key: PYTHON_VERSION
+        value: 3.11.0
+    healthCheckPath: /health
+    autoDeploy: true

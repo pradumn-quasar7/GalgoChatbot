@@ -1,0 +1,447 @@
+{
+  "university": {
+    "name": "Galgotias University",
+    "tagline": "India's Leading Private University in Noida",
+    "established": "2011",
+    "location": {
+      "address": "Plot No.2, Sector 17-A, Yamuna Expressway, Opposite Buddha International Circuit, Greater Noida, Gautam Buddh Nagar, Uttar Pradesh 203201",
+      "city": "Greater Noida",
+      "state": "Uttar Pradesh",
+      "pincode": "203201",
+      "landmark": "Opposite Buddha International Circuit, Yamuna Expressway"
+    },
+    "contact": {
+      "registrar_email": "registrar@galgotiasuniversity.edu.in",
+      "vc_office_email": "vcoffice@galgotiasuniversity.edu.in",
+      "website": "https://www.galgotiasuniversity.edu.in",
+      "admissions_portal": "https://admissions.galgotiasuniversity.edu.in",
+      "student_portal": "https://gustudent.icloudems.com",
+      "employee_portal": "https://gu.icloudems.com",
+      "lms": "https://lms.galgotiasuniversity.org"
+    },
+    "accreditations": ["NAAC", "UGC", "AICTE", "NBA", "AACSB"],
+    "rankings": {
+      "nirf": "Ranked in NIRF",
+      "placement": "University with BEST Placements",
+      "recognition": "Top-ranked private university in India"
+    },
+    "type": "Private University"
+  },
+  "admissions": {
+    "portal": "https://admissions.galgotiasuniversity.edu.in",
+    "procedure": [
+      "Step 1: Register online at admissions.galgotiasuniversity.edu.in",
+      "Step 2: Fill in the application form with personal and academic details",
+      "Step 3: Upload required documents (marksheets, ID proof, photos)",
+      "Step 4: Pay the application fee online",
+      "Step 5: Appear for counselling/merit-based selection or entrance exam",
+      "Step 6: Receive admission offer letter",
+      "Step 7: Pay tuition fee to confirm admission",
+      "Step 8: Complete document verification at the campus"
+    ],
+    "entrance_exams": {
+      "engineering": ["JEE Main", "CUET", "GU-SAT (Galgotias University Scholastic Aptitude Test)"],
+      "management": ["CAT", "MAT", "XAT", "CMAT", "CUET-PG", "GU entrance test"],
+      "law": ["CLAT", "CUET"],
+      "medical": ["NEET", "CUET"],
+      "others": ["CUET", "GU entrance test", "Merit-based"]
+    },
+    "important_dates_2025_26": {
+      "application_start": "November 2024",
+      "application_deadline": "June 2025",
+      "counselling": "June-July 2025",
+      "classes_begin": "August 2025"
+    },
+    "lateral_entry": "Available for Diploma holders in engineering (2nd year direct admission to B.Tech)",
+    "phd_admission": "Twice a year (Summer and Winter sessions). Requires a Master's degree with minimum 55% marks.",
+    "international_admissions": {
+      "portal": "https://admissions.galgotiasuniversity.edu.in/international-application-form",
+      "contact": "https://www.galgotiasuniversity.edu.in/p/international/contact-us",
+      "process": "Online application → Document verification → Offer letter → Visa assistance → Pre-arrival support"
+    },
+    "documents_required": [
+      "Class 10th marksheet and certificate",
+      "Class 12th marksheet and certificate",
+      "Graduation marksheets (for PG admissions)",
+      "Entrance exam scorecard (JEE/CAT/CUET etc.)",
+      "Aadhaar Card / Passport",
+      "Passport size photographs (4-6 copies)",
+      "Category certificate (SC/ST/OBC if applicable)",
+      "Migration certificate (from previous institution)",
+      "Character certificate"
+    ],
+    "refund_policy": "Refund available as per UGC guidelines. Full refund if withdrawal before last date of admission, partial refund within specific timelines."
+  },
+  "fee_structure": {
+    "note": "Fees are approximate and subject to change. Contact admissions for exact figures.",
+    "undergraduate": {
+      "btech": {
+        "program": "B.Tech (4 years)",
+        "annual_fee_range": "₹1,50,000 - ₹2,25,000 per year",
+        "specializations": [
+          "Computer Science & Engineering",
+          "Computer Science (AI & ML)",
+          "Computer Science (Data Science)",
+          "Computer Science (Cloud Computing)",
+          "Computer Science (Cyber Security)",
+          "Electronics & Communication",
+          "Mechanical Engineering",
+          "Civil Engineering",
+          "Electrical Engineering",
+          "Information Technology"
+        ]
+      },
+      "bba": {
+        "program": "BBA (3 years)",
+        "annual_fee_range": "₹1,00,000 - ₹1,50,000 per year"
+      },
+      "bca": {
+        "program": "BCA (3 years)",
+        "annual_fee_range": "₹80,000 - ₹1,20,000 per year"
+      },
+      "bsc": {
+        "program": "B.Sc (3 years)",
+        "annual_fee_range": "₹60,000 - ₹1,00,000 per year"
+      },
+      "ba_llb": {
+        "program": "BA LLB / BBA LLB (5 years Integrated)",
+        "annual_fee_range": "₹1,20,000 - ₹1,80,000 per year"
+      },
+      "bcom": {
+        "program": "B.Com (3 years)",
+        "annual_fee_range": "₹60,000 - ₹1,00,000 per year"
+      },
+      "bpharm": {
+        "program": "B.Pharm (4 years)",
+        "annual_fee_range": "₹1,00,000 - ₹1,50,000 per year"
+      }
+    },
+    "postgraduate": {
+      "mtech": {
+        "program": "M.Tech (2 years)",
+        "annual_fee_range": "₹1,00,000 - ₹1,50,000 per year"
+      },
+      "mba": {
+        "program": "MBA (2 years)",
+        "annual_fee_range": "₹1,50,000 - ₹2,00,000 per year"
+      },
+      "mca": {
+        "program": "MCA (2 years)",
+        "annual_fee_range": "₹80,000 - ₹1,20,000 per year"
+      },
+      "msc": {
+        "program": "M.Sc (2 years)",
+        "annual_fee_range": "₹60,000 - ₹1,00,000 per year"
+      },
+      "llm": {
+        "program": "LLM (1 year)",
+        "annual_fee_range": "₹1,00,000 - ₹1,50,000 per year"
+      }
+    },
+    "doctoral": {
+      "phd": {
+        "program": "Ph.D (3-5 years)",
+        "annual_fee_range": "₹50,000 - ₹80,000 per year"
+      }
+    },
+    "hostel": {
+      "boys": "₹70,000 - ₹90,000 per year (including meals)",
+      "girls": "₹80,000 - ₹1,00,000 per year (including meals)",
+      "note": "Fee varies by room type (single/double/triple sharing)"
+    },
+    "other_fees": {
+      "registration": "₹1,000 - ₹2,000 (one time)",
+      "security_deposit": "₹10,000 - ₹20,000 (refundable)",
+      "exam_fee": "Included in tuition fee",
+      "library": "Included in tuition fee"
+    }
+  },
+  "schools_and_programs": {
+    "schools": [
+      {
+        "name": "School of Computer Science and Engineering",
+        "programs": ["B.Tech CSE", "B.Tech CSE (AI&ML)", "B.Tech CSE (Data Science)", "B.Tech CSE (Cloud Computing)", "B.Tech CSE (Cyber Security)", "M.Tech CSE", "Ph.D"],
+        "url": "https://www.galgotiasuniversity.edu.in/p/schools/school-of-computing-science-and-engineering"
+      },
+      {
+        "name": "School of Artificial Intelligence",
+        "programs": ["B.Tech AI", "M.Tech AI", "Ph.D in AI"],
+        "url": "https://www.galgotiasuniversity.edu.in/p/schools/school-of-artificial-intelligence"
+      },
+      {
+        "name": "School of Engineering",
+        "programs": ["B.Tech ECE", "B.Tech Mechanical", "B.Tech Civil", "B.Tech Electrical", "M.Tech", "Ph.D"],
+        "url": "https://www.galgotiasuniversity.edu.in/p/schools/school-of-engineering"
+      },
+      {
+        "name": "School of Business",
+        "programs": ["BBA", "MBA", "EMBA", "Ph.D"],
+        "url": "https://www.galgotiasuniversity.edu.in/p/schools/school-of-business"
+      },
+      {
+        "name": "School of Computer Applications & Technology",
+        "programs": ["BCA", "MCA", "B.Sc IT"],
+        "url": "https://www.galgotiasuniversity.edu.in/p/schools/school-of-computer-applications-technology"
+      },
+      {
+        "name": "School of Law",
+        "programs": ["BA LLB (5-year)", "BBA LLB (5-year)", "LLM", "Ph.D in Law"]
+      },
+      {
+        "name": "School of Forensic Sciences",
+        "programs": ["B.Sc Forensic Sciences", "M.Sc Forensic Sciences"],
+        "url": "https://www.galgotiasuniversity.edu.in/p/schools/school-of-forensic-sciences"
+      },
+      {
+        "name": "School of Aviation, Logistics & Tourism Management",
+        "programs": ["BBA Aviation", "B.Sc Aviation", "Diploma in Aviation"],
+        "url": "https://www.galgotiasuniversity.edu.in/p/schools/school-of-aviation-logistics-tourism-management"
+      },
+      {
+        "name": "School of Skill Sciences & Entrepreneurship",
+        "programs": ["Various skill-based programs", "Diploma courses"],
+        "url": "https://www.galgotiasuniversity.edu.in/p/schools/school-of-skill-sciences-and-entrepreneurship"
+      },
+      {
+        "name": "School of Pharmacy",
+        "programs": ["B.Pharm", "M.Pharm", "Ph.D Pharmacy"]
+      },
+      {
+        "name": "School of Nursing",
+        "programs": ["B.Sc Nursing", "M.Sc Nursing", "GNM"]
+      },
+      {
+        "name": "School of Liberal Arts",
+        "programs": ["BA (Hons)", "MA", "B.Des"]
+      }
+    ],
+    "program_types": {
+      "certificate": "Short-term certificate programs (3-6 months)",
+      "diploma": "Diploma programs (1-2 years)",
+      "undergraduate": "4-year B.Tech, 3-year BBA/BCA/B.Sc/B.Com, 5-year integrated law",
+      "postgraduate": "2-year M.Tech/MBA/MCA, 1-year LLM",
+      "doctoral": "3-5 year Ph.D programs",
+      "online": "Online courses through galgotiasonline.edu.in",
+      "working_professionals": "Lateral entry and weekend programs for working professionals"
+    }
+  },
+  "scholarships": {
+    "types": [
+      {
+        "name": "Merit Scholarship",
+        "eligibility": "Students scoring 90%+ in Class 12 or high JEE/CUET scores",
+        "benefit": "Up to 50-100% fee waiver"
+      },
+      {
+        "name": "Academic Excellence Scholarship",
+        "eligibility": "Top performers in university exams",
+        "benefit": "10-25% fee reduction for next semester"
+      },
+      {
+        "name": "Sports Scholarship",
+        "eligibility": "National/State level sports achievers",
+        "benefit": "Partial to full fee waiver"
+      },
+      {
+        "name": "GU-SAT Scholarship",
+        "eligibility": "Students clearing GU-SAT (Galgotias Scholastic Aptitude Test) with high scores",
+        "benefit": "Up to 100% tuition fee waiver based on rank"
+      },
+      {
+        "name": "International Student Scholarship",
+        "eligibility": "International students",
+        "benefit": "Merit-based scholarship - up to 30% fee reduction"
+      },
+      {
+        "name": "Sibling Scholarship",
+        "eligibility": "Siblings of current GU students",
+        "benefit": "Special fee concession"
+      }
+    ],
+    "government_schemes": [
+      "UP State Scholarship (pre and post matric)",
+      "SC/ST/OBC reservations and grants",
+      "Bihar Student Credit Card Scheme",
+      "National Scholarship Portal (NSP) schemes",
+      "Education loans from major banks (SBI, PNB, Bank of Baroda)"
+    ],
+    "financial_aid": {
+      "loans": "Tie-ups with major banks for education loans",
+      "emi": "EMI facility available for fee payment",
+      "installments": "Semester-wise fee payment option"
+    }
+  },
+  "placements": {
+    "statistics": {
+      "organizations_recruited": "1200+",
+      "highest_package_2026": "₹60 LPA",
+      "average_package": "₹5.4 LPA",
+      "niche_offers": "300+",
+      "startups_recruited": "100+",
+      "placement_rate": "90%+ eligible students placed"
+    },
+    "top_recruiters": [
+      "TCS", "Infosys", "Wipro", "HCL", "Cognizant", "Accenture",
+      "Amazon", "Microsoft", "Google", "IBM", "Deloitte", "KPMG",
+      "Oracle", "SAP", "Capgemini", "Tech Mahindra", "L&T",
+      "Goldman Sachs", "JP Morgan", "Morgan Stanley", "HDFC Bank",
+      "ICICI Bank", "Bajaj Finance", "Paytm", "Zomato", "Swiggy",
+      "Flipkart", "Samsung", "Bosch", "Airbus", "Mahindra"
+    ],
+    "departments": {
+      "cpdd": "Career Planning and Development Division (CPDD) - trains students for placements",
+      "tp_department": "Training & Placement Department (T&P) - coordinates campus recruitments"
+    },
+    "programs": [
+      "Employability Enhancement Program (EEP)",
+      "Mock interviews and group discussions",
+      "Industry guest lectures",
+      "Corporate workshops",
+      "Internship support",
+      "Resume building assistance",
+      "Aptitude and soft skills training"
+    ],
+    "internships": "600+ companies offer internships. Many B.Tech programs have mandatory internship in 3rd year.",
+    "industry_connects": "Corporate tie-ups with 200+ companies for live projects and internships"
+  },
+  "campus_life": {
+    "campus_size": "52 acres",
+    "location_description": "On Yamuna Expressway, Greater Noida - excellent connectivity from Delhi NCR",
+    "hostel": {
+      "available": true,
+      "types": ["Boys Hostel", "Girls Hostel"],
+      "facilities": ["24/7 Wi-Fi", "AC/Non-AC rooms", "Mess facility", "Laundry", "Indoor games", "TV room", "CCTV surveillance", "Security staff"],
+      "meals": "Veg and non-veg mess with hygienic food",
+      "capacity": "Thousands of students"
+    },
+    "sports": {
+      "outdoor": ["Cricket", "Football", "Basketball", "Volleyball", "Tennis", "Athletics", "Swimming"],
+      "indoor": ["Table Tennis", "Badminton", "Chess", "Carrom", "Gym/Fitness Centre"],
+      "achievements": "Multiple national and state level sports achievements by students"
+    },
+    "clubs_and_societies": [
+      "Coding Club / Tech Clubs",
+      "Robotics Club",
+      "Music Society",
+      "Dance Society",
+      "Drama/Theatre Club",
+      "Photography Club",
+      "Literary Society",
+      "Entrepreneurship Cell (E-Cell)",
+      "NSS (National Service Scheme)",
+      "NCC (National Cadet Corps)",
+      "Cultural Committees",
+      "Sports Clubs"
+    ],
+    "events": {
+      "annual_fest": "Unifest - Annual Cultural and Technical Festival",
+      "tech_events": "Hackathons, Coding Competitions, Tech Symposiums",
+      "cultural_events": "Freshers Party, Farewell, Cultural Nights",
+      "sports_events": "Annual Sports Meet",
+      "convocation": "Annual Convocation Ceremony"
+    },
+    "facilities": {
+      "library": "State-of-the-art library with 1 lakh+ books, e-journals, digital resources",
+      "laboratories": "50+ well-equipped labs (Computer, Physics, Chemistry, Engineering, AI, Robotics)",
+      "cafeteria": "Multiple food courts and cafeterias with diverse cuisine",
+      "healthcare": "Medical centre/infirmary on campus with qualified doctors and nurses",
+      "transport": "Buses connecting to Delhi, Noida, Greater Noida and surrounding areas",
+      "atm": "ATM facility on campus",
+      "wifi": "Campus-wide Wi-Fi connectivity",
+      "auditorium": "Large auditorium for events and conferences",
+      "innovation_centre": "Galgotias Incubation Centre - 100+ startups",
+      "ios_centre": "iOS Development Centre (ISDP)"
+    },
+    "special_centres": [
+      "Galgotias Centre for Supercomputing & Advanced AI Research",
+      "HP-Intel AI for Future Workforce Lab",
+      "Cisco Centre of Excellence",
+      "Tata Technologies Learning Centre",
+      "Galgotias Semiconductor Research Lab (G-SRL)",
+      "Galgotias Centre for Drone Intelligence & Simulation",
+      "Galgotias Centre for Design Thinking & Augmented Reality",
+      "Advanced Geotechnical and Earth Science Center"
+    ]
+  },
+  "research": {
+    "overview": "Strong research culture with multiple R&D centres, patents, and publications",
+    "publications": "Thousands of research papers in Scopus and WoS indexed journals",
+    "patents": "100+ patents filed and granted",
+    "dsir_recognition": "DSIR-SIRO (Scientific and Industrial Research Organisation) recognition",
+    "centres": [
+      "Galgotias Centre for Interdisciplinary Research",
+      "Research & Development Cell",
+      "Centres of Excellence in various domains"
+    ],
+    "phd_programs": "Ph.D programs available in all major disciplines"
+  },
+  "academics": {
+    "learning_system": "Choice Based Credit System (CBCS) aligned with NEP-2020",
+    "nep_2020": "Fully implementing National Education Policy 2020 with multidisciplinary approach",
+    "academic_calendar": "Available at https://www.galgotiasuniversity.edu.in/p/academic-calendar",
+    "examination": {
+      "system": "Continuous Evaluation + Semester End Examination (SEE)",
+      "components": "Mid-Term Exam (MTE) + Semester End Exam (SEE) + Assignments + Practicals",
+      "grading": "10-point grading scale",
+      "exam_portal": "https://www.galgotiasuniversity.edu.in/p/examination_cell"
+    },
+    "mou_partners": "200+ MOUs with national and international companies and universities",
+    "digital_learning": "LMS available at lms.galgotiasuniversity.org",
+    "online_courses": "galgotiasonline.edu.in for online learning"
+  },
+  "faqs": [
+    {
+      "q": "What is Galgotias University?",
+      "a": "Galgotias University is a leading private university located in Greater Noida, Uttar Pradesh, established in 2011. It is UGC-approved and NAAC accredited, offering 100+ programs across engineering, management, law, sciences, and more."
+    },
+    {
+      "q": "How do I apply for admission?",
+      "a": "Visit admissions.galgotiasuniversity.edu.in, register, fill the application form, upload documents, pay the fee, and wait for counselling. You can also apply through JEE Main, CUET, or GU-SAT scores."
+    },
+    {
+      "q": "What is the highest placement package?",
+      "a": "The highest package in 2026 is ₹60 LPA (Lakhs Per Annum). The average package is ₹5.4 LPA."
+    },
+    {
+      "q": "Is hostel facility available?",
+      "a": "Yes, Galgotias University has separate hostels for boys and girls with 24/7 security, Wi-Fi, mess, and other facilities."
+    },
+    {
+      "q": "What scholarships are available?",
+      "a": "Multiple scholarships are available: Merit-based (up to 100% fee waiver), Sports scholarships, GU-SAT scholarships, and government schemes. Contact admissions for details."
+    },
+    {
+      "q": "What is GU-SAT?",
+      "a": "GU-SAT is the Galgotias University Scholastic Aptitude Test - an entrance exam conducted by the university. High scorers get scholarships ranging from fee waivers to full scholarships."
+    },
+    {
+      "q": "Does Galgotias University have Ph.D programs?",
+      "a": "Yes, Ph.D programs are available in all major disciplines. Admissions happen twice a year (Summer and Winter sessions). Minimum qualification is a Master's degree with 55% marks."
+    },
+    {
+      "q": "What are the top companies that recruit from Galgotias?",
+      "a": "1200+ companies recruit from Galgotias including TCS, Infosys, Wipro, Amazon, Microsoft, Google, Deloitte, Goldman Sachs, and many more."
+    },
+    {
+      "q": "Is transportation available?",
+      "a": "Yes, university buses connect to Delhi, Noida, Greater Noida and surrounding areas. Visit https://www.galgotiasuniversity.edu.in/p/admission/transportation-services for routes and details."
+    },
+    {
+      "q": "What is the NIRF ranking of Galgotias University?",
+      "a": "Galgotias University is ranked in the NIRF (National Institutional Ranking Framework) and consistently improves its rankings year over year."
+    }
+  ],
+  "contact_info": {
+    "university_address": "Plot No.2, Sector 17-A, Yamuna Expressway, Opposite Buddha International Circuit, Greater Noida, Uttar Pradesh 203201",
+    "registrar": "registrar@galgotiasuniversity.edu.in",
+    "vc_office": "vcoffice@galgotiasuniversity.edu.in",
+    "admissions": "admissions.galgotiasuniversity.edu.in",
+    "how_to_reach": {
+      "by_metro": "Take Delhi Metro to Botanical Garden or similar stations, then cab/auto/bus to GU",
+      "by_bus": "Buses available from Delhi, Noida, Greater Noida",
+      "by_car": "Via Yamuna Expressway - well connected from Delhi-Agra highway",
+      "nearest_railway": "Hazrat Nizamuddin / New Delhi Railway Station (~35 km)",
+      "nearest_airport": "Indira Gandhi International Airport (~40 km)"
+    }
+  }
+}

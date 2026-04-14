@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galgotias University – AI Support Chatbot Demo</title>
+  <meta name="description" content="Galgotias University AI-powered support chatbot. Get instant answers about admissions, fees, courses, placements and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════ DEMO PAGE ═══ -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <div class="logo-icon">GU</div>
+      <div class="logo-text">
+        <span class="logo-main">Galgotias University</span>
+        <span class="logo-sub">Greater Noida, UP</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#placements">Placements</a>
+      <a href="#campus">Campus</a>
+      <a href="https://admissions.galgotiasuniversity.edu.in" target="_blank" class="nav-cta">Apply Now</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<!-- ──────────────────────────────── HERO ──────────────────────────────────── -->
+<section class="hero" id="about">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🏆 Top Ranked Private University in India</div>
+    <h1 class="hero-title">Shape Your Future at<br /><span class="gradient-text">Galgotias University</span></h1>
+    <p class="hero-desc">Greater Noida's premier institution offering 100+ programs across Engineering, Management, Law, Sciences & more — with 1200+ recruiting companies and a ₹60 LPA highest package.</p>
+    <div class="hero-actions">
+      <a href="https://admissions.galgotiasuniversity.edu.in" target="_blank" class="btn-primary">Apply Now →</a>
+      <button class="btn-ghost" onclick="window.galgoChat && window.galgoChat.open()">💬 Chat with GalgoBot</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">1200<span class="stat-plus">+</span></span><span class="stat-label">Recruiters</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">₹60<span class="stat-unit">LPA</span></span><span class="stat-label">Highest Package</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">52<span class="stat-unit">Acres</span></span><span class="stat-label">Green Campus</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">100<span class="stat-plus">+</span></span><span class="stat-label">Programs</span></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="campus-card">
+      <div class="campus-card-inner">
+        <div class="campus-icon">🎓</div>
+        <h3>Ask GalgoBot Anything!</h3>
+        <p>Get instant answers about admissions, fees, scholarships, placements & more.</p>
+        <div class="demo-queries">
+          <span onclick="askDemo('What is the fee for B.Tech CSE?')">💰 B.Tech Fees</span>
+          <span onclick="askDemo('Tell me about scholarships')">🏆 Scholarships</span>
+          <span onclick="askDemo('What are the placement stats?')">💼 Placements</span>
+          <span onclick="askDemo('How do I apply for admission?')">📝 Admissions</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────────────────────── PROGRAMS ──────────────────────────────── -->
+<section class="section programs" id="programs">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="badge">Academic Excellence</div>
+      <h2>Schools & Programs</h2>
+      <p>100+ programs across 20+ schools, designed with industry collaboration and NEP 2020 curriculum</p>
+    </div>
+    <div class="programs-grid">
+      <div class="program-card" style="--accent:#6366f1">
+        <div class="program-icon">💻</div>
+        <h3>Computer Science & Engineering</h3>
+        <p>B.Tech CSE, AI&ML, Data Science, Cloud Computing, Cyber Security</p>
+        <div class="program-tag">4 Year UG</div>
+      </div>
+      <div class="program-card" style="--accent:#06b6d4">
+        <div class="program-icon">🤖</div>
+        <h3>Artificial Intelligence</h3>
+        <p>Dedicated AI school with B.Tech AI, M.Tech AI, and research programs</p>
+        <div class="program-tag">UG + PG</div>
+      </div>
+      <div class="program-card" style="--accent:#10b981">
+        <div class="program-icon">📊</div>
+        <h3>School of Business</h3>
+        <p>BBA, MBA, EMBA with AACSB and industry-integrated curriculum</p>
+        <div class="program-tag">UG + PG</div>
+      </div>
+      <div class="program-card" style="--accent:#f59e0b">
+        <div class="program-icon">⚖️</div>
+        <h3>School of Law</h3>
+        <p>BA LLB, BBA LLB (5-year integrated), LLM, Ph.D in Law</p>
+        <div class="program-tag">5 Year Integrated</div>
+      </div>
+      <div class="program-card" style="--accent:#ef4444">
+        <div class="program-icon">⚙️</div>
+        <h3>School of Engineering</h3>
+        <p>B.Tech ECE, Mechanical, Civil, Electrical Engineering</p>
+        <div class="program-tag">4 Year UG</div>
+      </div>
+      <div class="program-card" style="--accent:#8b5cf6">
+        <div class="program-icon">🔬</div>
+        <h3>Sciences & Healthcare</h3>
+        <p>Pharmacy, Nursing, Forensic Science, B.Sc, M.Sc programs</p>
+        <div class="program-tag">UG + PG</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────────────────────── PLACEMENTS ──────────────────────────────── -->
+<section class="section placements dark-section" id="placements">
+  <div class="section-inner">
+    <div class="section-header light">
+      <div class="badge light">Industry Connect</div>
+      <h2>Outstanding Placements</h2>
+      <p>Consistently delivering top placement results with support from our dedicated Career Planning & Development Division</p>
+    </div>
+    <div class="placement-stats">
+      <div class="p-stat"><span>1200+</span><label>Organizations Recruited</label></div>
+      <div class="p-stat featured"><span>₹60 LPA</span><label>Highest Package 2026</label></div>
+      <div class="p-stat"><span>₹5.4 LPA</span><label>Average Package</label></div>
+      <div class="p-stat"><span>300+</span><label>Niche Offers</label></div>
+    </div>
+    <div class="recruiters-section">
+      <p class="recruiters-label">Top Recruiters</p>
+      <div class="recruiters-track">
+        <div class="recruiters-inner">
+          <span>TCS</span><span>Infosys</span><span>Amazon</span><span>Microsoft</span>
+          <span>Google</span><span>Wipro</span><span>HCL</span><span>Deloitte</span>
+          <span>Goldman Sachs</span><span>JP Morgan</span><span>Accenture</span>
+          <span>Cognizant</span><span>IBM</span><span>Oracle</span><span>Samsung</span>
+          <span>TCS</span><span>Infosys</span><span>Amazon</span><span>Microsoft</span>
+          <span>Google</span><span>Wipro</span><span>HCL</span><span>Deloitte</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────────────────────── CAMPUS ──────────────────────────────── -->
+<section class="section campus" id="campus">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="badge">Life at GU</div>
+      <h2>Vibrant Campus Life</h2>
+      <p>52-acre green campus with world-class facilities, 100+ clubs, sports, and a thriving startup ecosystem</p>
+    </div>
+    <div class="campus-grid">
+      <div class="campus-item">
+        <div class="campus-item-icon">🏠</div>
+        <h4>Hostels</h4>
+        <p>Separate boys & girls hostels with 24/7 Wi-Fi, security & hygienic mess</p>
+      </div>
+      <div class="campus-item">
+        <div class="campus-item-icon">📚</div>
+        <h4>Library</h4>
+        <p>1 Lakh+ books, digital journals, e-resources & a silent study zone</p>
+      </div>
+      <div class="campus-item">
+        <div class="campus-item-icon">🏃</div>
+        <h4>Sports</h4>
+        <p>Cricket, Football, Swimming, Basketball, Badminton, Gym & more</p>
+      </div>
+      <div class="campus-item">
+        <div class="campus-item-icon">🚀</div>
+        <h4>Incubation</h4>
+        <p>100+ startups at Galgotias Incubation Centre — India's largest</p>
+      </div>
+      <div class="campus-item">
+        <div class="campus-item-icon">🎭</div>
+        <h4>Clubs & Fests</h4>
+        <p>Unifest, Robotics, Music, Dance, Drama, Photography & 50+ clubs</p>
+      </div>
+      <div class="campus-item">
+        <div class="campus-item-icon">🔬</div>
+        <h4>Labs</h4>
+        <p>50+ advanced labs including AI, Cisco, HP-Intel & Tata Technologies centres</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────────────────────── CONTACT ──────────────────────────────── -->
+<section class="section contact dark-section">
+  <div class="section-inner contact-inner">
+    <div class="contact-info">
+      <div class="badge light">Get In Touch</div>
+      <h2>Contact Galgotias University</h2>
+      <div class="contact-items">
+        <div class="contact-item">
+          <span class="c-icon">📍</span>
+          <div>
+            <strong>Address</strong>
+            <p>Plot No.2, Sector 17-A, Yamuna Expressway<br/>Greater Noida, UP 203201</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="c-icon">📧</span>
+          <div>
+            <strong>Email</strong>
+            <p>registrar@galgotiasuniversity.edu.in</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="c-icon">🌐</span>
+          <div>
+            <strong>Website</strong>
+            <p>www.galgotiasuniversity.edu.in</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-cta">
+      <div class="cta-card">
+        <h3>🤖 Try GalgoBot Now!</h3>
+        <p>Get instant answers to all your questions about Galgotias University — admissions, fees, courses, placements and more!</p>
+        <button class="btn-primary" onclick="window.galgoChat && window.galgoChat.open()">Start Chatting →</button>
+        <div class="cta-features">
+          <span>✅ Available 24/7</span>
+          <span>✅ English & Hindi</span>
+          <span>✅ Instant Replies</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>© 2026 Galgotias University. All rights reserved.</p>
+    <p class="footer-sub">Plot No.2, Sector 17-A, Yamuna Expressway, Greater Noida, UP 203201</p>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════ GALGOBOT WIDGET ══════════════ -->
+<!-- This is the embeddable chatbot widget -->
+<div id="galgo-chat-widget">
+
+  <!-- Floating Trigger Button -->
+  <button class="galgo-trigger" id="galgoTrigger" aria-label="Open GalgoBot" title="Chat with GalgoBot">
+    <div class="trigger-icon open-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      </svg>
+    </div>
+    <div class="trigger-icon close-icon hidden">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </div>
+    <span class="trigger-pulse"></span>
+  </button>
+
+  <!-- Chat Window -->
+  <div class="galgo-window" id="galgoWindow" aria-hidden="true" role="dialog" aria-label="GalgoBot Chat">
+
+    <!-- Header -->
+    <div class="galgo-header">
+      <div class="galgo-header-left">
+        <div class="bot-avatar">
+          <span>GU</span>
+          <span class="avatar-status"></span>
+        </div>
+        <div class="header-info">
+          <h4>GalgoBot</h4>
+          <span class="header-status">
+            <span class="status-dot"></span> Online • Galgotias University
+          </span>
+        </div>
+      </div>
+      <div class="galgo-header-right">
+        <button class="icon-btn" id="langToggle" title="Toggle Hindi/English" aria-label="Switch Language">
+          <span id="langLabel">हि</span>
+        </button>
+        <button class="icon-btn" id="clearChat" title="Clear chat" aria-label="Clear conversation">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/>
+          </svg>
+        </button>
+        <button class="icon-btn close-btn" id="galgoClose" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div class="galgo-messages" id="galgoMessages" role="log" aria-live="polite" aria-label="Chat messages">
+      <!-- Messages populated by JS -->
+    </div>
+
+    <!-- Quick Suggestions -->
+    <div class="galgo-suggestions" id="galgoSuggestions">
+      <button class="suggestion-chip" data-msg="How do I apply for admission?">📝 How to apply?</button>
+      <button class="suggestion-chip" data-msg="What is the fee for B.Tech CSE?">💰 B.Tech Fees</button>
+      <button class="suggestion-chip" data-msg="Tell me about scholarships">🏆 Scholarships</button>
+      <button class="suggestion-chip" data-msg="What are the placement statistics?">💼 Placements</button>
+      <button class="suggestion-chip" data-msg="Tell me about hostel facilities">🏠 Hostel</button>
+      <button class="suggestion-chip" data-msg="What courses does Galgotias offer?">📚 Courses</button>
+    </div>
+
+    <!-- Input area -->
+    <div class="galgo-input-area">
+      <div class="galgo-input-wrap">
+        <textarea
+          id="galgoInput"
+          class="galgo-input"
+          placeholder="Ask me anything about Galgotias University..."
+          rows="1"
+          aria-label="Type your message"
+        ></textarea>
+        <button class="galgo-send" id="galgoSend" aria-label="Send message" title="Send">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </div>
+      <div class="galgo-footer-bar">
+        <span>Powered by <strong>GalgoBot AI</strong> • Galgotias University</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="chatbot.js"></script>
+<script>
+  // Demo helper: open chat and pre-fill message
+  function askDemo(msg) {
+    if (window.galgoChat) {
+      window.galgoChat.open();
+      setTimeout(() => window.galgoChat.sendMessage(msg), 400);
+    }
+  }
+</script>
+</body>
+</html>
