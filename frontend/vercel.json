@@ -1,26 +1,15 @@
 {
-  "version": 2,
-  "name": "galgotias-chatbot",
-  "builds": [
-    {
-      "src": "*.html",
-      "use": "@vercel/static"
-    }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "/$1"
-    }
-  ],
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Cache-Control", "value": "public, max-age=3600" }
-      ]
-    }
-  ]
+    "version": 2,
+    "name": "galgotias-chatbot",
+    "cleanUrls": true,
+    "headers": [
+          {
+                  "source": "/(.*)",
+                  "headers": [
+                            { "key": "X-Content-Type-Options", "value": "nosniff" },
+                            { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+                            { "key": "Cache-Control", "value": "public, max-age=3600" }
+                  ]
+          }
+    ]
 }
